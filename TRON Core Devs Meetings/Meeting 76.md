@@ -1,7 +1,5 @@
 # Core Devs Community Call 76
 
-> [Machine-generated transcript (Chinese)](https://hackmd.io/-R4V_9C9TWerYtbTgim5Og)
-
 ### Meeting Date/Time: December 9th, 2026, 7:00-8:00 UTC
 
 ### Meeting Duration: 60 Mins
